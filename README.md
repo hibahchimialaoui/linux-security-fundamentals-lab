@@ -8,7 +8,7 @@ Environment: Ubuntu 26.04 server + Kali Linux on VMware, isolated Host-only netw
 
 ## Progress
 - [x] 01 Baseline and Lynis score (60/100)
-- [ ] 02 Users, groups and sudo
+- [x] 02 Users, groups and sudo
 - [ ] 03 Files and permissions
 - [ ] 04 Processes and services
 - [ ] 05 Network and firewall
