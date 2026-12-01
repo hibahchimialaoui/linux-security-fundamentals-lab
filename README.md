@@ -1,4 +1,4 @@
-﻿# Linux Security Fundamentals Lab
+# Linux Security Fundamentals Lab
 
 Hands-on lab: I take a default Ubuntu server, find what is weak, fix it, and prove each fix with evidence.
 
@@ -9,10 +9,7 @@ Environment: Ubuntu 26.04 server + Kali Linux on VMware, isolated Host-only netw
 ## Progress
 - [x] 01 Baseline and Lynis score (60/100)
 - [x] 02 Users, groups and sudo
-- [ ] 03 Files and permissions
-- [ ] 04 Processes and services
-- [ ] 05 Network and firewall
-- [ ] 06 SSH hardening
-- [ ] 07 Logging and detection
-- [ ] 08 Bash audit script
-- [ ] 09 Final Lynis score and report
+- [x] 03 Files, permissions, ACLs and SUID review
+- [ ] 04 Services, firewall and network exposure
+- [ ] 05 SSH hardening and brute-force detection
+- [ ] 06 Audit script and final Lynis score
